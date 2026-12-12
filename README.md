@@ -1,6 +1,7 @@
 Lion High School Attendance Dashboard
 
-Dashibodi ya mahudhurio kwa Kiswahili kwa principal wa Lion High School. Ina vichungi 2 — darasa na tarehe — KPI 3 na charts 3 zinazoonyesha mwenendo wa mahudhurio, mahudhurio kwa darasa, na hawakuwepo kwa darasa.
+"Attendance Dashboard in English for the Principal of Lion High School. It has 2 filters — class and date — 3 KPIs and 3 charts showing attendance trends, class attendance, and absenteeism by class."
+
 
 Live dashboard: https://lion-attendance-dashboard-n5lgpvdgnleu54comfelbt.streamlit.app/
 GitHub: https://github.com/alexmugendi39-svg/lion-attendance-dashboard
